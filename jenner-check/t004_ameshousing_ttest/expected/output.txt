@@ -1,0 +1,13 @@
+            The TTEST Procedure             
+            Variable:  SalePrice            
+
+       N         Mean     Std Dev    Std Err
+--------  -----------  ----------  ---------
+      25  170732.0000  36366.0066  7273.2013
+
+    H0: Mean = 135000.0     
+
+      DF   t Value  Pr > |t|
+--------  --------  --------
+      24      4.91    <.0001
+

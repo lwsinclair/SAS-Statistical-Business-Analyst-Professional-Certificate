@@ -1,0 +1,13 @@
+         The TTEST Procedure          
+         Variable:  BodyTemp          
+
+       N      Mean   Std Dev   Std Err
+--------  --------  --------  --------
+      54   98.1685    0.8902    0.1211
+
+      H0: Mean = 98.6       
+
+      DF   t Value  Pr > |t|
+--------  --------  --------
+      53     -3.56    0.0008
+

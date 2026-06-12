@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_safety_logistic",
+  "source_file": "Introduction to Statistical Analysis: Hypothesis Testing/course support/solutions/st107s02.sas",
+  "source_blob_sha": "89764e8d56024fc515c11fd4a972dc167a568d7d",
+  "source_commit": "a0f35c6c8cbe784c825cc9343982e1c4301e6729",
+  "tier": "real_data",
+  "notes": "Vehicle safety logistic regression; models probability of below-average safety rating using vehicle weight. Data: 24-row safety sample. Adapted: replaced STAT1.safety with PROC IMPORT."
+}

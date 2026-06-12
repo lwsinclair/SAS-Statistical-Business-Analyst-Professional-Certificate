@@ -1,0 +1,39 @@
+                                     
+---------------------------  --------
+Number of Observations Read        24
+Number of Observations Used        24
+
+            Response Profile            
+   Probability modeled is Unsafe='1'    
+
+Ordered Value  Unsafe    Total Frequency
+-------------  --------  ---------------
+            1  0                      12
+            2  1                      12
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: Unsafe
+
+Criterion     Value
+---------  --------
+AIC          35.896
+-2 Log L     31.896
+SC           38.252
+
+            Analysis of Maximum Likelihood Estimates            
+
+Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------------  ---------------  ----------
+Intercept    2.2014          1.9736           1.2442      0.2647
+Weight      -0.0007          0.0006           1.2956      0.2550
+
+                   Profile Likelihood Confidence Limits for Odds Ratios                   
+
+Effect    Point Estimate  95% Profile Likelihood CL Lower  95% Profile Likelihood CL Upper
+--------  --------------  -------------------------------  -------------------------------
+Weight             0.999                            0.998                            1.000
+

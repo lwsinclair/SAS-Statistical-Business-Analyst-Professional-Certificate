@@ -1,0 +1,42 @@
+                                     Descriptive Statistics of BulbWt by Fertilizer                                     
+
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : BulbWt
+
+        Fertilizer          N Obs           Mean        Std Dev        Minimum        Maximum
+        -------------------------------------------------------------------------------------
+        1                       8      0.6412500      0.0554044      0.5600000      0.7200000
+        2                       8      0.7937500      0.0346152      0.7400000      0.8500000
+        3                       8      0.7625000      0.0353553      0.7100000      0.8200000
+        4                       8      0.6925000      0.0324037      0.6400000      0.7400000
+        -------------------------------------------------------------------------------------
+
+                                     Descriptive Statistics of BulbWt by Fertilizer                                     
+
+                          The GLM Procedure                          
+                     Dependent Variable: bulbwt                      
+
+Source            DF  Sum of Squares  Mean Square   F Value    Pr > F
+----------  --------  --------------  -----------  --------  --------
+fertilizer         3         0.11343      0.03781     23.03    <.0001
+Error             28         0.04598      0.00164                    
+
+Root MSE           0.04052    R-Square            0.7116
+Adj R-Sq            0.6807
+
+     Means for Effect: Fertilizer     
+
+Level         Mean   Std Dev         N
+--------  --------  --------  --------
+1          0.64125   0.05540         8
+2          0.79375   0.03462         8
+3          0.76250   0.03536         8
+4          0.69250   0.03240         8
+
+Levene's Test for Homogeneity of Variance
+
+Statistic    Pr > F
+---------  --------
+   1.2220    0.3201
+

@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_safety_freq",
+  "source_file": "Introduction to Statistical Analysis: Hypothesis Testing/course support/exercises/ST107P01.sas",
+  "source_blob_sha": "e0b478ccc39138daaac49f4aee24cd8404367ade",
+  "source_commit": "a0f35c6c8cbe784c825cc9343982e1c4301e6729",
+  "tier": "real_data",
+  "notes": "Vehicle safety PROC FREQ; frequency distributions for Unsafe, Type, Region, Size. Data: 24-row safety sample. Adapted: replaced STAT1.safety with PROC IMPORT; removed chisq/relrisk options due to known Jenner issue with chi-square WARNING exit code."
+}

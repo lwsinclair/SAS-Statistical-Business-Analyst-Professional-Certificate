@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_normtemp_ttest",
+  "source_file": "Introduction to Statistical Analysis: Hypothesis Testing/course support/exercises/ST101P01.sas",
+  "source_blob_sha": "de936ef2d3ac98b65442adb81e74047446b8b523",
+  "source_commit": "a0f35c6c8cbe784c825cc9343982e1c4301e6729",
+  "tier": "real_data",
+  "notes": "Body temperature t-test; tests whether mean body temperature = 98.6. Data: 54-row normtemp sample. Adapted: replaced STAT1.NormTemp libname with PROC IMPORT from ./input/normtemp.csv."
+}

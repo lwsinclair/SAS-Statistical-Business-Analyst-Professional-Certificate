@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_ameshousing_ttest",
+  "source_file": "Introduction to Statistical Analysis: Hypothesis Testing/course support/demos/st101d02.sas",
+  "source_blob_sha": "0f7b35e52c9c4c881e720c6fca1402746d7ecf54",
+  "source_commit": "a0f35c6c8cbe784c825cc9343982e1c4301e6729",
+  "tier": "real_data",
+  "notes": "Ames housing one-sample t-test; tests whether mean SalePrice = $135,000. Data: 25-row ameshousing sample. Adapted: replaced STAT1.ameshousing3 with PROC IMPORT from ./input/ameshousing.csv."
+}

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-12T13:30:19Z",
+  "_captured_run_id": "r_019ebc06719476a18dc127da937fe36b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "PROC MEANS",
+    "PROC GLM data=garlic"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

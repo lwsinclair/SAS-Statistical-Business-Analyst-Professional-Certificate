@@ -1,0 +1,34 @@
+options obs=100;
+
+/* Ames Housing sample data used in st101d02 */
+data ameshousing3;
+    length Heating_QC $ 2 Central_Air $ 1;
+    input SalePrice Gr_Liv_Area Heating_QC $ Central_Air $ Fireplaces Bonus;
+    datalines;
+215000 1656 Ex Y 1 1
+105000 896 TA Y 0 0
+172000 1329 Gd Y 0 0
+244000 2110 Ex Y 1 1
+189900 1629 Gd Y 1 1
+195500 1604 Gd Y 1 1
+213500 1338 TA Y 0 0
+191500 1280 Gd Y 0 0
+236500 1616 Ex Y 2 1
+189000 1804 TA Y 1 1
+175900 1655 TA Y 0 0
+119000 1072 TA N 0 0
+145000 1040 TA N 0 0
+159000 1182 Gd Y 0 0
+135000 1200 TA Y 0 0
+140000 1098 TA Y 0 0
+128000 1078 TA N 0 0
+155000 1216 TA Y 0 0
+190000 1560 Gd Y 1 1
+178000 1395 Gd Y 0 0
+202500 1700 Ex Y 1 1
+127000 1040 TA N 0 0
+145000 1190 TA Y 0 0
+165000 1226 Gd Y 0 0
+152000 1085 TA Y 0 0
+;
+run;

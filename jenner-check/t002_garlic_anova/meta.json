@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_garlic_anova",
+  "source_file": "Introduction to Statistical Analysis: Hypothesis Testing/course support/exercises/ST102P01.sas",
+  "source_blob_sha": "4a9762c442825b926af603530af4b1ef8698207d",
+  "source_commit": "a0f35c6c8cbe784c825cc9343982e1c4301e6729",
+  "tier": "real_data",
+  "notes": "One-way ANOVA on garlic fertilizer experiment; tests whether mean bulb weight differs across 4 fertilizer types. Data: 32-row garlic sample. Adapted: replaced STAT1.Garlic with PROC IMPORT."
+}
